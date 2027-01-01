@@ -1,0 +1,13 @@
+
+[default.extend-words]
+Mak = "Mak"  # Timothy Mak, PRS tutorial author
+# words that should not be corrected
+
+
+[default.extend-identifiers]
+PRSice = "PRSice"  # PRSice software
+
+[files]
+extend-exclude = [
+    ".gitignore",
+]

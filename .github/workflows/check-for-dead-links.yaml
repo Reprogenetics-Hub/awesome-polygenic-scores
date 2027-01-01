@@ -1,0 +1,21 @@
+name: "Check For Dead Links"
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 08:00 EST (UTC-5; 09:00 EDT) on the 1st of every
+    # other month (Jan, Mar, May, Jul, Sep, Nov)
+    - cron: "0 13 1 */2 *"
+
+permissions:
+  contents: read
+  issues: write
+
+
+
+jobs:
+  linkcheck:
+    uses: O957/awehelper/.github/workflows/check-for-dead-links.yaml@main
+    permissions:
+      contents: read
+      issues: write
